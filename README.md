@@ -219,6 +219,15 @@ Need autonomous multi-agent swarm orchestration, private datacenter infrastructu
 
 ## 📄 License & Provenance
 
+## Production Packs, B2B Hardening & Sponsor the Lab
+
+All core tooling in this repository remains **100% open source under the MIT License**. To fund ongoing GPU benchmarks and support teams running autonomous coding agents in production, we offer:
+
+1. **Sovereign Policy & Red-Team Pro Pack (\):** Pre-built \PreToolUse\ guardrails for OWASP LLM Top 10, \.env\/secret exfiltration, Terraform/AWS/Kubernetes destructive ops, and CI/CD adversarial probe suites. Request access via \ennialencar@benni-os.net\.
+2. **Live Reality Lock Sandbox (Free):** Test deterministic verification invariants across 8 engineering domains at [benni-master-os.bennialencar.workers.dev](https://benni-master-os.bennialencar.workers.dev/).
+3. **B2B Hardening & Custom Domain Packs:** Book a 30-minute pilot & architecture review via \ennialencar@benni-os.net\ ([Systems & Services](https://benni-os.net/portfolio/#services)).
+4. **Sponsor the Open-Source Research Lab:** Found this toolkit valuable in production? Fund reproducible benchmarks and new MIT releases via PayPal (\lencaroyale@gmail.com\) or by starring the repo.
+
 - **License:** [MIT License](LICENSE)
 - **Author:** Benni Alencar (`bennialencar@benni-os.net`)
 - **Architecture:** Benni Master OS v9.4 Tier-0 Governance Standard
